@@ -1,0 +1,65 @@
+body{
+    margin: 0px;
+    min-height: 100vh;
+    background: url("./img.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #111111;
+}
+
+h1,h2{
+    text-align: center;
+}
+
+#divisions-list{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.division{
+    border-radius: 10px;
+    width: 20vw;
+    background-color: antiquewhite;
+}
+
+.division h3{
+    text-align: center;
+}
+
+.division .list{
+    margin: 0 15%;
+}
+
+ul{
+    list-style: none;
+    margin: 10px 0;
+    padding: 0;
+}
+
+.task{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+} 
+
+.task>span{
+    margin: 0;
+    padding:2.5px;
+    font-weight: 600;
+}
+
+.task-input{
+    border-radius: 2.5px;
+    border: 1px solid #111111;
+    margin-bottom: 5px;
+    width: 100%;
+}
+
+.add-btn{
+    border: none;
+    border-radius: 2.5px;
+    margin-bottom: 10px;
+}
+

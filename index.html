@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>To Do App</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' href='index.css'>
+</head>
+<body>
+    <h1>Your To-Do Application</h1>
+    <h2>To-Do List</h2>
+    <div id="divisions-list">
+        <div class="division" id="imp-urg">
+            <h3>Important & Urgent</h3>
+            <div class="list">
+                <ul></ul>
+                <input type="text" name="task" placeholder="eg. studying for exam" class="task-input">
+                <button class="add-btn">+ add task</button>
+            </div>
+        </div>
+        <div class="division" id="imp-nourg">
+            <h3>Important & Not Urgent</h3>
+            <div class="list">
+                <ul></ul>
+                <input type="text" name="task" placeholder="eg. completing project" class="task-input">
+                <button class="add-btn">+ add task</button>
+            </div>
+        </div>
+        <div class="division" id="noimp-urg">
+            <h3>Not Important & Urgent</h3>
+            <div class="list">
+                <ul></ul>
+                <input type="text" name="task" placeholder="eg. clearing garbage" class="task-input">
+                <button class="add-btn">+ add task</button>
+            </div>
+        </div>
+        <div class="division" id="noimp-nourg">
+            <h3>Not Important & Not Urgent</h3>
+            <div class="list">
+                <ul></ul>
+                <input type="text" name="task" placeholder="eg. fixing bulb" class="task-input">
+                <button class="add-btn">+ add task</button>
+            </div>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>
