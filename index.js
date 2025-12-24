@@ -31,11 +31,11 @@ divisions.forEach((ele, i) => {
         }
     })
 
-    // event delegation: delete only when clicking the span (x); toggle done on label/checkbox
+    
     list.addEventListener("click", (e) => {
       const target = e.target;
-      // delete item when clicking the 'x' span or clicking the checkbox
-      if (target.matches("span")|| target.closest("label")) {
+    
+      if (target.matches("span")|| target.matches("label")|| target.matches("input[type='checkbox']")) {
         const li = target.closest("li");
         const index = Number(li.querySelector("input").value);
         tasks.splice(index, 1);
